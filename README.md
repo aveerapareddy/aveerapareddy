@@ -15,7 +15,7 @@
 
 Ten years in production systems (Java/Spring, Kafka, Kubernetes). The last four on agent orchestration, MCP-governed tool access, retrieval, and LLM evaluation. Now working a layer down: model serving, KV caching, continuous batching, quantization, distributed inference.
 
-Day job: lead architect of a **statewide disaster-intelligence platform** for Texas emergency management — analysts ask one question in English instead of querying five systems by hand.
+Past contract client engagement: **Texas Disaster Information System (TDIS), June 2024–August 2026** — developed multi-agent AI services integrating retrieval, structured queries, and geospatial tools.
 
 ---
 
@@ -26,8 +26,6 @@ Day job: lead architect of a **statewide disaster-intelligence platform** for Te
 **2 — If a change can't fail a gate, it isn't shippable.** Golden datasets per agent, grounding and faithfulness scoring, LLM-as-judge with human spot-checks, regression suites in MLflow enforced on every release — plus the same checks sampled online, because retrieval drifts even when nothing was deployed.
 
 **3 — Throughput is a scheduling problem before it's a GPU problem.** Batching, admission control, and queue discipline move more numbers than another card does.
-
-<img src="assets/benchmark.svg" alt="Continuous batching: ~1,335 req/s vs ~510 unbatched" width="100%">
 
 ---
 
@@ -62,7 +60,7 @@ Every arrow is a place to enforce something. That's the job.
 ### GPU Inference Platform
 OpenAI-compatible serving control plane — admission control, queueing, multi-model routing, SSE streaming, and a custom continuous-batching scheduler.
 
-Ships with scaling sweeps and rule-based bottleneck reports, so the **2.6×** above is reproducible rather than claimed.
+Engineering focus: admission control, scheduling, streaming, and observable serving behavior. Reproducible evaluation remains a research priority.
 
 `Python` `FastAPI` `vLLM` `OpenTelemetry` `Prometheus`
 
