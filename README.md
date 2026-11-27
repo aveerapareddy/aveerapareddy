@@ -127,6 +127,12 @@ Databricks · PySpark · Delta Lake · Unity Catalog · Airflow · BigQuery · S
 
 ---
 
+## Research
+
+Research interests: AI systems, embodied AI, robot learning, and intelligent autonomous systems.
+
+[Research portfolio and study protocol](https://github.com/aveerapareddy/aveerapareddy.github.io/tree/main/research) — a proposed reproducible evaluation of deadline-aware simulated navigation. Study implementation, pilot validation, and results are pending; this is a research agenda, not a publication or measured finding.
+
 ## Writing
 
 Essays on execution semantics, production LLM orchestration, and RAG failure modes — **[veerapareddy.dev](https://veerapareddy.dev)**
